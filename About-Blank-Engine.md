@@ -12,7 +12,10 @@ NOTE: All the assets used in the engine are for educational purpose only and do 
 **Blank Engine Development Team:**
 
 John Alson Entuna - Engine and Systems Programmer                
-            Paul Anton Rae Aguilar - Game Programmer, Engine Designer, and Documentation
+
+Paul Anton Rae Aguilar - Game Programmer, Engine Designer, and Documentation
+
+Zamir Badua - Game Engine Professor and Adviser
 
 Tools Used:
 
