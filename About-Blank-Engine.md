@@ -5,6 +5,7 @@ Blank Engine is a game engine made using C++ 11 and SFML (Simple and Fast Multim
 NOTE: All the assets used in the engine are for educational purpose only and do not intend for profitable use.
 
 
+
 **Blank Engine Development Team:**
 
 John Alson Entuna - Engine and Systems Programmer                
