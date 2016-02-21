@@ -12,7 +12,7 @@ Blank Engine Technical Document
 Blank Engine Development Team
 
 John Alson Entuna - Engine and Systems Programmer
-Paul Aguilar - Game Programmer and Documentation
+Paul Anton Rae Aguilar - Game Programmer, Engine Designer, and Documentation
 
 Tools Used:
 
